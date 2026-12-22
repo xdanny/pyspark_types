@@ -9,10 +9,10 @@ packages = [{include = "pyspark_types"}]
 [tool.poetry.dependencies]
 python = "^3.10"
 pyspark = "^3.3.2"
-pytest = "^7.2.1"
-black = "^23.1.0"
 pydantic = "^2.6.1"
 
+[tool.poetry.group.dev.dependencies]
+pytest = "^7.2.1"
 
 [build-system]
 requires = ["poetry-core"]
